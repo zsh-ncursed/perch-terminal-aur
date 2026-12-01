@@ -1,0 +1,10 @@
+src/
+pkg/
+*.pkg.tar.zst
+*.AppImage
+*.log
+.SRCINFO.tmp
+squashfs-root/
+AppRun
+.DirIcon
+perch-terminal.desktop
